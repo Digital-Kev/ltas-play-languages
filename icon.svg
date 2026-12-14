@@ -5,6 +5,6 @@
 <g transform="rotate(-8 256 256)"><path d="M200 172.5 L117 258 L200 343.5" fill="none" stroke-width="63" stroke-linecap="round" stroke-linejoin="round" stroke="#1A1A1A"/><path d="M200 172.5 L117 258 L200 343.5" fill="none" stroke-width="45" stroke-linecap="round" stroke-linejoin="round" stroke="#fff"/>
 <g transform="translate(-14 0)" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
 <path d="M262 196 L322 170 L350 170 L350 336 L304 336 L304 222 L270 236 Z"/>
-<path d="M368 172 L414 172 L404 286 L378 286 Z"/><circle cx="391" cy="317" r="31"/></g><g transform="translate(-14 0)" fill="#fff" stroke="#fff" stroke-width="0" stroke-linejoin="round" stroke-linecap="round">
+<path d="M368 172 L414 172 L405 262 L377 262 Z"/><rect x="369" y="292" width="44" height="44" rx="5"/></g><g transform="translate(-14 0)" fill="#fff" stroke="#fff" stroke-width="0" stroke-linejoin="round" stroke-linecap="round">
 <path d="M262 196 L322 170 L350 170 L350 336 L304 336 L304 222 L270 236 Z"/>
-<path d="M368 172 L414 172 L404 286 L378 286 Z"/><circle cx="391" cy="317" r="22"/></g></g></svg>
+<path d="M368 172 L414 172 L405 262 L377 262 Z"/><rect x="369" y="292" width="44" height="44" rx="5"/></g></g></svg>
