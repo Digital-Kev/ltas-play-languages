@@ -1,6 +1,6 @@
 /* Makes the game work with no internet. The whole game is one page, so caching it is enough.
    Online: always try the network first so updates arrive. Offline: use the saved copy. */
-const CACHE = 'lats-lang-v15';
+const CACHE = 'lats-lang-v16';
 const FAMILY = CACHE.replace(/\d+$/, '');
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
@@ -22,6 +22,8 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  // The How to Play video is asked for in pieces (iPhones insist on it): the browser fetches it itself, and it is not saved.
+  if (req.headers.has('range') || req.url.endsWith('.mp4')) return;
   event.respondWith(
     fetch(req, { cache: 'no-cache' })
       .then((res) => {
